@@ -1,24 +1,3 @@
-# Font
-font-family = JetBrainsMono Nerd Font
-font-size = 14
-
-# Theme
-theme = light:Catppuccin Latte,dark:Catppuccin Mocha
-
-# Window
-window-padding-x = 12
-window-padding-y = 12
-background-opacity = 0.95
-
-# Cursor
-# cursor-style: bar/block/underline/block_hollow
-cursor-style = block
-cursor-style-blink = true
-
-# Misc
-confirm-close-surface = false
-shell-integration-features = cursor,sudo,title
-
 ### Hey 👋
 
 ![_](https://komarev.com/ghpvc/?username=deependujha&color=green)
